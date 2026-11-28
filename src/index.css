@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #050406;
+    --bg-secondary: #0c090d;
+    --red-primary: #dc2626;
+    --red-dark: #7f1d1d;
+    --red-glow: #ef4444;
+    --gold: #d97706;
+    --text-primary: #f5f5f5;
+    --text-secondary: #a3a3a3;
+  }
+
+  body {
+    background-color: #050406;
+    color: #f3f4f6;
+    font-family: 'Noto Sans Bengali', 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-bengali {
+  font-family: 'Noto Serif Bengali', serif;
+}
+
+.font-bengali-sans {
+  font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+/* Occult Glow and Gradients */
+.glow-red-button {
+  background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-red-button:hover {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  box-shadow: 0 0 32px rgba(239, 68, 68, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.glow-red-border {
+  box-shadow: 0 0 15px rgba(220, 38, 38, 0.25);
+}
+
+.occult-card {
+  background: linear-gradient(180deg, rgba(20, 15, 22, 0.95) 0%, rgba(9, 7, 10, 0.98) 100%);
+  border: 1px solid rgba(185, 28, 28, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.occult-card:hover {
+  border-color: rgba(239, 68, 68, 0.6);
+  box-shadow: 0 10px 30px -10px rgba(220, 38, 38, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070608;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f1013;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #991b1b;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.85;
+    filter: drop-shadow(0 0 12px rgba(220, 38, 38, 0.5));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 25px rgba(239, 68, 68, 0.8));
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}

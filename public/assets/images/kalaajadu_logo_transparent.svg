@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" fill="none">
+  <defs>
+    <linearGradient id="tridentGoldRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d4d" />
+      <stop offset="40%" stop-color="#dc2626" />
+      <stop offset="80%" stop-color="#991b1b" />
+      <stop offset="100%" stop-color="#550000" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <filter id="divineGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="glow" />
+      <feMerge>
+        <feMergeNode in="glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#divineGlow)">
+    <!-- Central Blade -->
+    <path d="M50 4 L57 36 L53 50 L47 50 L43 36 Z" fill="url(#tridentGoldRed)" />
+    <path d="M50 10 L53 34 L50 38 L47 34 Z" fill="url(#goldAccent)" opacity="0.85" />
+
+    <!-- Left Barb / Curved Prong -->
+    <path d="M43 50 C35 45 25 36 18 20 C20 27 26 38 33 46 C23 40 12 36 4 39 C13 47 25 58 41 58 Z" fill="url(#tridentGoldRed)" />
+    <!-- Right Barb / Curved Prong -->
+    <path d="M57 50 C65 45 75 36 82 20 C80 27 74 38 67 46 C77 40 88 36 96 39 C87 47 75 58 59 58 Z" fill="url(#tridentGoldRed)" />
+
+    <!-- Yantra Central Ring & Third Eye Skull Element -->
+    <circle cx="50" cy="60" r="8" fill="url(#tridentGoldRed)" stroke="url(#goldAccent)" stroke-width="1.5" />
+    <ellipse cx="47.5" cy="59" rx="1.5" ry="2" fill="#180000" />
+    <ellipse cx="52.5" cy="59" rx="1.5" ry="2" fill="#180000" />
+    <circle cx="50" cy="54" r="1.2" fill="url(#goldAccent)" />
+    
+    <!-- Central Shaft -->
+    <rect x="47" y="68" width="6" height="32" rx="1.5" fill="url(#tridentGoldRed)" />
+    <rect x="46" y="74" width="8" height="2" fill="url(#goldAccent)" />
+    <rect x="46" y="86" width="8" height="2" fill="url(#goldAccent)" />
+
+    <!-- Bottom Sacred Pommel Ring -->
+    <circle cx="50" cy="106" r="9" stroke="url(#goldAccent)" stroke-width="3" fill="none" />
+    <circle cx="50" cy="106" r="4" fill="url(#tridentGoldRed)" />
+  </g>
+</svg>
